@@ -6,7 +6,7 @@ from part1 import calculate_interest
     (1000, "30.00"), #tier 1 Boundary
     (11000, "380.00"), #tier 2 Boundary
     (100000, "3940.00"), #tier 3 Boundary
-    (110000, "4390.00"),#tier 4 calculation
+    (110000, "111111.00"),#tier 4 calculation
 ])
 
 #testing bounddaries
